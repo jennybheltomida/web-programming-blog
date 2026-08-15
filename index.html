@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Page</title>
+    <title>TOMIDA</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
         <h1>Welcome to Webprog Blog Project!</h1>
         <nav>
@@ -17,22 +18,44 @@
     </header>
 
     <main>
-        <section>
+        <section class="about">
             <h2>About Me</h2>
-            <p>Hello! I'm learning HTML and CSS.</p>
+            <p>Hello! I'm a student currently learning HTML and CSS. </p>
         </section>
-        
-        <section>
+
+        <section class="skills">
             <h2>My Skills</h2>
             <ul>
                 <li>HTML</li>
                 <li>CSS</li>
             </ul>
         </section>
+
+        <section class="hobbies">
+            <h2>My Hobbies</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-card">
+                    <h3>Swimming</h3>
+                    <p>Swimming is one of my favorite activities because it's a great way to stay fit and relax at the same time.</p>
+                    <img src="swimming.jpg" alt="Swimming" width="300" height="500" />
+                </div>
+                <div class="hobby-card">
+                    <h3>Music</h3>
+                    <p>Listening to music is one of my favorite ways to unwind and enjoy different genres and artists.</p>
+                    <img src="music.jpg" alt="Music" />
+                </div>
+                <div class="hobby-card">
+                    <h3>Art</h3>
+                    <p>I enjoy doing art because it allows me to be creative and express my ideas visually through drawing and design.</p>
+                    <img src="art.jpg" alt="Art" />
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
         <p>&copy; 2026 My First Page</p>
     </footer>
+
 </body>
 </html>
