@@ -1,61 +1,311 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TOMIDA</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jennybhel Tomida – BSCS 3B</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&family=Space+Grotesk:wght@400;700;900&display=swap" rel="stylesheet" />
+  <!-- Tailwind-like utility classes are replaced with custom CSS -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-    <header>
-        <h1>Welcome to Webprog Blog Project!</h1>
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
+  <div id="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="brand-logo">
+            <img 
+              src="my-photo.jpg" 
+              alt="Logo" 
+              style="width:100%; height:100%; object-fit:cover; border-radius:50%; display:block;" 
+            />
+          </div>
+          <div>
+            <div class="brand-name">TOMIDA, Jennybhel M.</div>
+            <div class="brand-sub">3rd Year · CS Student</div>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="#" class="nav-link active" data-target="home">Home</a>
+          <a href="#" class="nav-link" data-target="about">About</a>
+          <a href="#" class="nav-link" data-target="contact">Contact</a>
         </nav>
+      </div>
     </header>
 
-    <main>
-        <section class="about">
-            <h2>About Me</h2>
-            <p>Hello! I'm a student currently learning HTML and CSS. </p>
-        </section>
-
-        <section class="skills">
-            <h2>My Skills</h2>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-            </ul>
-        </section>
-
-        <section class="hobbies">
-            <h2>My Hobbies</h2>
-            <div class="hobbies-grid">
-                <div class="hobby-card">
-                    <h3>Swimming</h3>
-                    <p>Swimming is one of my favorite activities because it's a great way to stay fit and relax at the same time.</p>
-                    <img src="swimming.jpg" alt="Swimming" width="300" height="500" />
-                </div>
-                <div class="hobby-card">
-                    <h3>Music</h3>
-                    <p>Listening to music is one of my favorite ways to unwind and enjoy different genres and artists.</p>
-                    <img src="music.jpg" alt="Music" />
-                </div>
-                <div class="hobby-card">
-                    <h3>Art</h3>
-                    <p>I enjoy doing art because it allows me to be creative and express my ideas visually through drawing and design.</p>
-                    <img src="art.jpg" alt="Art" />
-                </div>
+    <!-- Hero -->
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Open to Internships · 2026
+          </div>
+          <h1 class="hero-title">
+            Building the web,<br />
+            <em class="hero-highlight">one commit</em><br />
+            at a time.
+          </h1>
+          <p class="hero-desc">
+            I'm Tomida — a 3rd year Computer Science student passionate about
+            front‑end development, UI design, and shipping things that actually work.
+          </p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-outline" data-target="contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-card-wrapper">
+          <div class="hero-card">
+            <div style="width:76px; height:76px; border-radius:50%; overflow:hidden; background:#f5e642; flex-shrink:0;">
+              <img 
+                src="my-photo.jpg" 
+                alt="Tomida" 
+                style="width:100%; height:100%; object-fit:cover; display:block;" 
+              />
             </div>
-        </section>
+            <div>
+              <div class="hero-card-name">Tomida</div>
+              <div class="hero-card-sub">CS · 3rd year</div>
+            </div>
+            <div class="hero-card-dots">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+          <!-- decorative blobs -->
+          <div class="blob blob-blue"></div>
+          <div class="blob blob-red"></div>
+          <div class="blob blob-yellow"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-bar"></div>
+
+    <!-- Main content -->
+    <main class="container main-content">
+      <!-- About -->
+      <section id="about" class="about-section">
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-card-inner">
+              <div class="about-accent"></div>
+              <div>
+                <h2 class="about-title">About Me</h2>
+                <p class="about-text">
+                  Third year in, and I've gone from writing my first
+                  <code class="about-code">&lt;div&gt;</code>
+                  to building structured, styled, and version‑controlled web pages.
+                </p>
+                <p class="about-text about-text-secondary">
+                  When I'm not in the school campus, I'm swimming laps, sketching wireframes
+                  in my notebook, or deep in a playlist. I believe the best
+                  developers are curious people who care about craft.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="info-grid">
+            <div class="info-item">
+              <span class="info-label">Year</span>
+              <span class="info-value">3rd Year</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Major</span>
+              <span class="info-value">Computer Science</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Focus</span>
+              <span class="info-value">Improving Skills</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Status</span>
+              <span class="info-value">Seeking Internship</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+            <!-- Skills -->
+      <section class="skills-section">
+        <div class="section-header">
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <span class="skill-name">HTML</span>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:100%; background:#ff4d3b;"></div>
+            </div>
+          </div>
+          <div class="skill-card">
+            <span class="skill-name">CSS</span>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:100%; background:#3b82f6;"></div>
+            </div>
+          </div>
+          <div class="skill-card">
+            <span class="skill-name">Git &amp; GitHub</span>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width:100%; background:#2dd4bf;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hobbies -->
+      <section class="hobbies-section">
+        <div class="section-header">
+          <h2 class="section-title">Hobbies</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="hobbies-grid">
+          <!-- Hobby 1 -->
+          <div class="hobby-card" data-accent="#3b82f6">
+            <div class="hobby-image">
+              <img src="https://images.unsplash.com/photo-1558617320-e695f0d420de?w=600&h=400&fit=crop&auto=format" alt="Swimming pool" />
+              <div class="hobby-shape">
+                <div class="shape-circle" style="background:#3b82f6;"></div>
+              </div>
+            </div>
+            <div class="hobby-body">
+              <h3 class="hobby-title">Swimming</h3>
+              <p class="hobby-desc">
+                Swimming disciplines my mind as much as my body
+                the same focus I bring to debugging at 2am.
+              </p>
+            </div>
+            <div class="hobby-accent" style="background:#3b82f6;"></div>
+          </div>
+          <!-- Hobby 2 -->
+          <div class="hobby-card" data-accent="#ff4d3b">
+            <div class="hobby-image">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop&auto=format" alt="Headphones" />
+              <div class="hobby-shape">
+                <div class="shape-triangle" style="border-bottom-color:#ff4d3b;"></div>
+              </div>
+            </div>
+            <div class="hobby-body">
+              <h3 class="hobby-title">Music</h3>
+              <p class="hobby-desc">
+                Listening to music is one of my favorite ways to unwind and enjoy different genres and artists.
+              </p>
+            </div>
+            <div class="hobby-accent" style="background:#ff4d3b;"></div>
+          </div>
+          <!-- Hobby 3 -->
+          <div class="hobby-card" data-accent="#2dd4bf">
+            <div class="hobby-image">
+              <img src="https://images.unsplash.com/photo-1541753866388-0b3c701627d3?w=600&h=400&fit=crop&auto=format" alt="Painting outdoors" />
+              <div class="hobby-shape">
+                <div class="shape-square" style="background:#2dd4bf;"></div>
+              </div>
+            </div>
+            <div class="hobby-body">
+              <h3 class="hobby-title">Art &amp; Design</h3>
+              <p class="hobby-desc">
+                Sketching, painting, and exploring color theory are my creative outlets.
+              </p>
+            </div>
+            <div class="hobby-accent" style="background:#2dd4bf;"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="contact-section">
+        <div class="contact-inner">
+          <div>
+            <div class="contact-badge">Available for Internships</div>
+            <h2 class="contact-title">Let's build something together.</h2>
+            <p class="contact-desc">
+              I'm actively looking for summer internships. If you have an opportunity
+              or just want to talk code, reach out.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:tomida@email.com" class="btn btn-contact-email">Send an Email →</a>
+            <a href="https://www.linkedin.com/in/jen-tomida-a3029b42b/" class="btn btn-contact-linkedin">LinkedIn Profile</a>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 My First Page</p>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span class="footer-brand">TOMIDA</span>
+        <span class="footer-copy">© 2026 · 3rd Year CS Student · All Rights Reserved</span>
+        <div class="footer-dots">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
     </footer>
+  </div>
 
+  <script>
+    (function() {
+      // Navigation highlighting and smooth scrolling
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sections = {
+        home: document.getElementById('home'),
+        about: document.getElementById('about'),
+        contact: document.getElementById('contact')
+      };
+
+      function setActive(link) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      }
+
+      function scrollToSection(id) {
+        const el = sections[id];
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }
+
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          const target = this.dataset.target;
+          setActive(this);
+          scrollToSection(target);
+        });
+      });
+
+      // Also handle "Contact Me" button in hero
+      document.querySelectorAll('[data-target]').forEach(el => {
+        if (el.tagName === 'A' && el.dataset.target) {
+          el.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = this.dataset.target;
+            const navLink = document.querySelector(`.nav-link[data-target="${target}"]`);
+            if (navLink) setActive(navLink);
+            scrollToSection(target);
+          });
+        }
+      });
+
+      // Hobby card hover effect (shadow lift)
+      const hobbyCards = document.querySelectorAll('.hobby-card');
+      hobbyCards.forEach(card => {
+        const accent = card.dataset.accent || '#000';
+        card.addEventListener('mouseenter', function() {
+          this.style.transform = 'translateY(-4px)';
+          this.style.boxShadow = `0 12px 32px ${accent}22`;
+        });
+        card.addEventListener('mouseleave', function() {
+          this.style.transform = 'translateY(0)';
+          this.style.boxShadow = 'none';
+        });
+      });
+
+      // Optional: set initial active based on scroll (can add later)
+      // For simplicity, we keep Home active by default.
+    })();
+  </script>
 </body>
 </html>
